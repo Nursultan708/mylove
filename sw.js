@@ -1,4 +1,4 @@
-const root=self.registration.scope,domain='gift:'+root+':',key=domain+'13.0',home=new URL('index.html',root).href;
+const root=self.registration.scope,domain='gift:'+root+':',key=domain+'14.0',home=new URL('index.html',root).href;
 const assets=[home,new URL('heart.png',root).href,new URL('app.webmanifest',root).href];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(key);await c.addAll(assets);await self.skipWaiting()
